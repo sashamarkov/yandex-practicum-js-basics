@@ -1,0 +1,35 @@
+Ваша задача — написать функцию makeFIO, которая добавляет к переданному ей объекту поле fio. В это поле должны быть записаны фамилия и имя пользователя, разделённые пробелом. То есть для описанного в коде объекта user значением такого поля должно быть Петров Василий.
+
+---
+Используйте интерполяцию строк для формирования значения поля fio.
+
+---
+index.html
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Тренажёр 4.3 Аргументы</title>
+    </head>
+    <body>
+        <div style="width: 100%; height: 100vh">
+            <div style="margin: 0 auto; width: fit-content;">
+                Откройте консоль, чтобы увидеть результат выполнения приложения.
+            </div>
+        </div>
+        <script>
+            /* Здесь должен быть ваш код */
+
+            const user = {
+                name: "Василий",
+                surname: "Петров",
+                age: 25
+            }
+
+            makeFIO(user);
+
+            console.log(user);
+        </script>
+    </body>
+</html>

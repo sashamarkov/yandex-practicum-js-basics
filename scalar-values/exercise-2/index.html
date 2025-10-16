@@ -1,0 +1,25 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Тренажёр 2.2 Скалярные значения</title>
+    </head>
+    <body>
+        <div style="width: 100%; height: 100vh">
+            <div style="margin: 0 auto; width: fit-content;">
+                Откройте консоль, чтобы увидеть результат выполнения приложения.
+            </div>
+        </div>
+        <script>
+            let x = 1666;
+            let multipleOf400 = x % 400 === 0;
+            let multipleOf100 = x % 100 === 0;
+            let multipleOf4 = x % 4 === 0;
+            if (multipleOf400 || (multipleOf4 && !multipleOf100)) {
+                console.log(`Високосный`);
+            } else {
+                console.log(`Невисокосный`);
+            }
+        </script>
+    </body>
+</html>

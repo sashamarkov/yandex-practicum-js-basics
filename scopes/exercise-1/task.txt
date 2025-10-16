@@ -1,0 +1,46 @@
+В данном коде используются две функции: calculateTriangleArea и calculateCircleArea. Первая рассчитывает площадь треугольника, вторая - площадь круга.
+Вам нужно:
+Создать глобальную константу с названием multiplier и сохранить в ней значение 3.14
+В функции calculateTriangleArea создать локальную константу с названием multiplier и сохранить в ней результат расчета полупериметра треугольника. Полупериметр рассчитывается из полученных в функции параметров как (a + b + c) / 2.
+Использовать имеющиеся функции для расчета площади треугольника со сторонами = 3, 4, 5 и круга c радиусом 10
+Сумму площадей вывести в консоль
+
+---
+В функции calculateTriangleArea нужно использовать const для создания константы функциональной области видимости
+
+---
+index.html
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Тренажёр 5.1 Области видимости: локальные и глобальные переменные</title>
+</head>
+
+<body>
+    <div style="width: 100%; height: 100vh">
+        <div style="margin: 0 auto; width: fit-content;">
+            Откройте консоль, чтобы увидеть результат выполнения приложения.
+        </div>
+    </div>
+    <script>
+        function calculateTriangleArea(a, b, c) {
+
+            const result = Math.sqrt(multiplier * (multiplier - a) * (multiplier - b) * (multiplier - c));
+            return result;
+        }
+
+        function calculateCircleArea(radius) {
+
+            const result = multiplier * radius * radius;
+            return result;
+        }
+
+        const result = // найдите сумму площадей фигур
+        console.log(`Результат: ${result}`);
+    </script>
+</body>
+
+</html>

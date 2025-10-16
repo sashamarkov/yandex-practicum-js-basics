@@ -1,0 +1,37 @@
+В этом примере нам задан массив const array = ['a', 'b', 'с', 'd', 'e', 'f'];.
+Напишите код, который удаляет countToDelete элементов из массива, начиная с элемента с индексом fromIndex. То есть в нашем случае мы должны удалить элементы 'b' и 'c':
+
+Выполните удаление за два шага. На первом шаге переместите все элементы в массиве влево. Перезапишите удаляемые так, как показано на рисунке:
+
+Удалите лишние элементы в конце массива:
+
+---
+Для удаления элемента в конце массив используйте метод pop.
+
+---
+index.html
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Тренажёр 7.1 Массивы и коллекции</title>
+    </head>
+    <body>
+        <div style="width: 100%; height: 100vh">
+            <div style="margin: 0 auto; width: fit-content;">
+                Откройте консоль, чтобы увидеть результат выполнения приложения.
+            </div>
+        </div>
+        <script>
+            const array = ['a', 'b', 'с', 'd', 'e', 'f'];
+
+            let fromIndex = 1;
+            const countToDelete = 2;
+
+           /* Здесь должен быть ваш код */
+
+            console.log(array);
+        </script>
+    </body>
+</html>

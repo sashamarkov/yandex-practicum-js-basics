@@ -1,0 +1,26 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Тренажёр 1.2 Объявление переменных</title>
+    </head>
+    <body>
+        <div style="width: 100%; height: 100vh">
+            <div style="margin: 0 auto; width: fit-content;">
+                Откройте консоль, чтобы увидеть результат выполнения приложения.
+            </div>
+        </div>
+        <script>
+            const a = 2;
+            const b = 7;
+            const c = 4;
+
+            const D = b * b - 4 * a * c;
+            const x1 = (-b + Math.pow(D, 0.5)) / (2 * a); 
+            const x2 = (-b - Math.pow(D, 0.5)) / (2 * a); 
+
+            console.log("Первый корень уравнения:", x1);
+            console.log("Второй корень уравнения:", x2);
+        </script>
+    </body>
+</html>

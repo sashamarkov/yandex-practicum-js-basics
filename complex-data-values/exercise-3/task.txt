@@ -1,0 +1,59 @@
+В этом примере представлены три функции:
+Функция fio формирует полное имя человека.
+Функция addressToString составляет строку с описанием адреса из отдельных частей.
+Функция companyDescription получает информацию о компании, которая состоит из имени директора компании и адреса компании.
+Описывать информацию о человеке, адресе и компании удобнее всего в виде объектов, чтобы оперировать этими понятиями в коде как едиными сущностями, а не набором переменных.
+Сделайте так, чтобы каждая из перечисленных функций принимала один параметр - объект, содержащий нужные ей данные:
+функция addressToString должна принимать объект address , который содержит информацию об адресе
+функция fio должна принимать объект person, который содержит информацию об имени, фамилии и отчестве человека
+функция companyDescription должна принимать объект company и деструктурировать его прямо в своей сигнатуре
+Создайте две константные переменные:
+director — содержит объект с информацией об имени, фамилии и отчестве директора компании.
+address — содержит объект с информацией об адресе компании.
+Используя короткую нотацию создайте на основе этих двух переменных объект company и передайте его в вызов функции companyDescription.
+
+---
+Синтаксис короткой нотации создания объекта выглядит так: const company = { address, director };.
+
+---
+index.html
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Тренажёр 6.3 Сложные значения данных</title>
+    </head>
+    <body>
+        <div style="width: 100%; height: 100vh">
+            <div style="margin: 0 auto; width: fit-content;">
+                Откройте консоль, чтобы увидеть результат выполнения приложения.
+            </div>
+        </div>
+        <script>
+           function fio(name, surname, patronymic) {
+               const shortFio = `${surname} ${name}`;
+               return patronymic ? `${shortFio} ${patronymic}` : shortFio;
+           }
+
+           function addressToString(city, street, home) {
+               return `Город ${city}, улица ${street}, дом ${home}`;
+           }
+
+           function companyDescription(name, surname, patronymic, city, street, home) {
+               const directorFio = fio(name, surname, patronymic);
+               const addressDescription = addressToString(city, street, home);
+               return `Директор: ${directorFio}\nАдрес: ${addressDescription}`;
+           }
+
+           console.log(companyDescription(
+               "Валерий",
+               "Коломиец",
+               "Петрович",
+               "Москва",
+               "Пушкинская",
+               5
+           ));
+        </script>
+    </body>
+</html>

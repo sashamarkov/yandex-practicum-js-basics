@@ -1,0 +1,30 @@
+Потренируемся использовать основные конструкции языка JavaScript.
+Ваша задача:
+Объявить константу K со значением 1.
+Написать цикл от 1 до 30.
+Вывести в этом цикле те значения, остаток от деления которых на 3 больше K.
+
+---
+Для вычисления остатка от деления используется операция %.
+
+---
+index.html
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Тренажёр 5.1 Условия</title>
+    </head>
+    <body>
+        <div style="width: 100%; height: 100vh">
+            <div style="margin: 0 auto; width: fit-content;">
+                Откройте консоль, чтобы увидеть результат выполнения приложения.
+            </div>
+        </div>
+        <script>
+           /* Здесь должен быть ваш код */
+        </script>
+    </body>
+</html>
+

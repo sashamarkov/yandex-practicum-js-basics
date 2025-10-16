@@ -1,0 +1,88 @@
+В этом примере функция dayAfterTomorrow принимает в качестве параметра день недели в виде строки и вычисляет какой
+день будет послезавтра по отношению к переданному ей.
+В коде функции вы видите повторяющиеся большие участки кода. Давайте вынесем дублирующийся код в отдельную функцию tomorrow
+и перепишем, используя её, функцию dayAfterTomorrow;
+
+---
+Вам стоит проверить значение, возвращаемое при первом вызове функции tomorrow, чтобы избежать ее
+повторного вызова если в этом нет уже смысла.
+Постарайтесь также обойтись без использования лишних локальных переменных.
+
+---
+index.html
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Тренажёр 4.2 Функции</title>
+    </head>
+    <body>
+        <div style="width: 100%; height: 100vh">
+            <div style="margin: 0 auto; width: fit-content;">
+                Откройте консоль, чтобы увидеть результат выполнения приложения.
+            </div>
+        </div>
+        <script>
+            function dayAfterTomorrow(day) {
+                let tomorrow;
+
+                switch (day) {
+                    case "Понедельник":
+                        tomorrow = "Вторник";
+                        break;
+                    case "Вторник":
+                        tomorrow = "Среда";
+                        break;
+                    case "Среда":
+                        tomorrow = "Четверг";
+                        break;
+                    case "Четверг":
+                        tomorrow = "Пятница";
+                        break;
+                    case "Пятница":
+                        tomorrow = "Суббота";
+                        break;
+                    case "Суббота":
+                        tomorrow = "Воскресенье";
+                        break;
+                    case "Воскресенье":
+                        tomorrow = "Понедельник";
+                        break;
+                    default:
+                        return;
+                }
+
+                let result;
+
+                switch (tomorrow) {
+                    case "Понедельник":
+                        result = "Вторник";
+                        break;
+                    case "Вторник":
+                        result = "Среда";
+                        break;
+                    case "Среда":
+                        result = "Четверг";
+                        break;
+                    case "Четверг":
+                        result = "Пятница";
+                        break;
+                    case "Пятница":
+                        result = "Суббота";
+                        break;
+                    case "Суббота":
+                        result = "Воскресенье";
+                        break;
+                    case "Воскресенье":
+                        result = "Понедельник";
+                        break;
+                }
+
+                return result;
+            }
+
+            console.log(dayAfterTomorrow("Среда"));
+        </script>
+    </body>
+</html>

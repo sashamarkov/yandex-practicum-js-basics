@@ -1,0 +1,34 @@
+Перед вами два массива: commonSet и reference.
+Пройдите по массиву reference, используя метод forEach .
+Если элемент этого массива содержится в массиве commonSet, увеличьте переменную value в 2 раза. Если не содержится, то увеличьте её на 2.
+Найдите индекс числа, которое получилось в переменной value в массиве commonSet , и выведите его в консоль.
+
+---
+Для проверки наличия элемента в массиве используйте метод includes, для поиска индекса — метод indexOf.
+
+---
+index.html
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Тренажёр 2.1 Поиск</title>
+    </head>
+    <body>
+        <div style="width: 100%; height: 100vh">
+            <div style="margin: 0 auto; width: fit-content;">
+                Откройте консоль, чтобы увидеть результат выполнения приложения.
+            </div>
+        </div>
+        <script>
+            const commonSet = [33, 54, 46, 82, 77, 64 ];
+            const reference = [42, 54, 88, 82, 33, 64];
+            let value = 1;
+
+            /* Здесь должен быть ваш код */
+
+            console.log(index);
+        </script>
+    </body>
+</html>

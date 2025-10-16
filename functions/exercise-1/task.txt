@@ -1,0 +1,39 @@
+Вспомним упражнение про високосный год из предыдущего урока.
+Давайте вынесем код, который определяет является ли год високосным, в отдельную функцию с именем isLeapYear.
+Эта функция должна принимать один параметр year и возвращать булево значение.
+С помощью этой функции определите являются ли високосными года 1234, 2200 и 2056.
+Для каждого из этих вариантов выведите в консоль строку Високосный или Невисокосный.
+
+---
+Для того чтобы выбрать какую строку выводить в консоль, используйте тернарную операцию ?.
+
+---
+index.html
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Тренажёр 4.1 Функции</title>
+    </head>
+    <body>
+        <div style="width: 100%; height: 100vh">
+            <div style="margin: 0 auto; width: fit-content;">
+                Откройте консоль, чтобы увидеть результат выполнения приложения.
+            </div>
+        </div>
+        <script>
+            const x = 1560;
+
+            const multipleOf100 = !(x % 100);
+            const multipleOf400 = !(x % 400);
+            const multipleOf4 = !(x % 4);
+
+            if ((multipleOf100 && multipleOf400) || (!multipleOf100 && multipleOf4)) {
+                console.log("Високосный");
+            } else {
+                console.log("Невисокосный");
+            }
+        </script>
+    </body>
+</html>

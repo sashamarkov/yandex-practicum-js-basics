@@ -1,0 +1,58 @@
+В этом коде определена функция average, которая для заданного диапазона целых чисел [a;b] вычисляет значение по формуле:
+R= 
+b−a
+a 
+2
+ +…+b 
+2
+ 
+​
+ .
+Приложение вызывает функцию average для диапазонов [5;50] и [10;80] и вычисляет сумму результатов.
+В данный момент в консоли выводится уведомление:
+Assertion failed: Результат 3446.7682539682537 не равен 3433.1507936507937 
+Ваша задача — найти ошибку в коде и исправить её, избавившись тем самым от уведомления об ошибке в консоли.
+
+---
+Ошибка возникает из-за неправильной работы с затенением переменных.
+
+---
+index.html
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Тренажёр 5.1 Области видимости: локальные и глобальные переменные</title>
+    </head>
+    <body>
+        <div style="width: 100%; height: 100vh">
+            <div style="margin: 0 auto; width: fit-content;">
+                Откройте консоль, чтобы увидеть результат выполнения приложения.
+            </div>
+        </div>
+        <script>
+            let result = 0;
+
+            function average(a, b) {
+                if (b <= a) {
+                    return undefined;
+                }
+
+                const x = b - a
+
+                for (let i = a; i <= b; i++) {
+                    const x = i * i;
+                    result += x;
+                }
+
+                return result / x;
+            }
+
+            result += average(5, 50)
+            result += average(10, 80)
+            
+            console.log(result === 3433.1507936507937 ? `Отлично, расчеты верны` : `Assertion failed: Результат ${result} не равен 3433.1507936507937`);
+        </script>
+    </body>
+</html>

@@ -1,0 +1,48 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Тренажёр 6.3 Сложные значения данных</title>
+    </head>
+    <body>
+        <div style="width: 100%; height: 100vh">
+            <div style="margin: 0 auto; width: fit-content;">
+                Откройте консоль, чтобы увидеть результат выполнения приложения.
+            </div>
+        </div>
+        <script>
+            function fio(person) {
+                const {name, surname, patronymic} = person;
+                const shortFio = `${surname} ${name}`;
+                return patronymic ? `${shortFio} ${patronymic}` : shortFio;
+            }
+
+            function addressToString(address) {
+                const {city, street, home} = address;
+                return `Город ${city}, улица ${street}, дом ${home}`;
+            }
+
+            function companyDescription({director, address}) {
+                const directorFio = fio(director);
+                const addressDescription = addressToString(address);
+                return `Директор: ${directorFio}\nАдрес: ${addressDescription}`;
+            }
+
+            const director = {
+                name: "Валерий",
+                surname: "Коломиец", 
+                patronymic: "Петрович"
+            };
+
+            const address = {
+                city: "Москва",
+                street: "Пушкинская",
+                home: 5
+            };
+
+            const company = {director, address};
+
+            console.log(companyDescription(company));
+        </script>
+    </body>
+</html>

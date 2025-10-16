@@ -1,0 +1,68 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Тренажёр 4.3 Функции</title>
+    </head>
+    <body>
+        <div style="width: 100%; height: 100vh">
+            <div style="margin: 0 auto; width: fit-content;">
+                Откройте консоль, чтобы увидеть результат выполнения приложения.
+            </div>
+        </div>
+        <script>
+            const PI = 3.14;
+            const radius = 2;
+            const side = 2;
+
+            const circleArea = PI * radius * radius;
+
+            const triangleHeight = Math.sqrt(3) * side / 2;
+            const triangleArea = triangleHeight * side / 2;
+
+            let result = "";
+
+            if (triangleArea > circleArea) {
+                result = `Площадь треугольника больше площади круга и равна ${triangleArea}.`;
+            } else {
+                result = `Площадь круга больше площади треугольника и равна ${circleArea}.`;
+            }
+
+            console.log(result);
+
+            switch (compareShapes(2, 2)) {
+                 case 0:
+                     console.log("Треугольник и круг одинаковы");
+                     break;
+                 case -1:
+                     console.log("Круг меньше треугольника");
+                     break;
+                 case 1:
+                     console.log("Круг больше треугольника");
+                     break;
+            }
+
+            function calculateCircleArea(radius) {
+                const PI = 3.14;
+                return PI * radius * radius;
+            }
+
+            function calculateTriangleArea(side) {
+                const triangleHeight = Math.sqrt(3) * side / 2;
+                return triangleHeight * side / 2;
+            }
+
+            function compareShapes(radius, side) {
+                let circleArea = calculateCircleArea(radius);
+                let triangleArea = calculateTriangleArea(side);
+                if (Math.abs(circleArea - triangleArea) < Math.EPSILON) {
+                    return 0;
+                }
+                if (circleArea > triangleArea) {
+                    return 1;
+                }
+                return -1;
+            }
+        </script>
+    </body>
+</html>
