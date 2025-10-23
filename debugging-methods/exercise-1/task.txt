@@ -1,0 +1,43 @@
+Перед вами функция findmatch, которая проверяет, есть ли в строке target подстрока search. Если подстрока есть, функция возвращает индекс её первого символа в строке target. Если подстрока не найдена, то -1.
+Но что-то пошло не так, и в консоли вместо индекса выводится -1.
+Ваша задача — используя известные вам методы отладки, исправить ошибки так, чтобы функция findmatch работала корректно.
+
+---
+Можете скачать код приложения и открыть в IDE, чтобы воспользоваться всеми возможностями отладки.
+
+---
+index.html
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <title>Тренажёр 5.1 Методы отладки</title>
+    </head>
+    <body>
+        <div style="width: 100%; height: 100vh">
+            <div style="margin: 0 auto; width: fit-content;">
+                Откройте консоль, чтобы увидеть результат выполнения приложения.
+            </div>
+        </div>
+        <script>
+            function findmatch(search, target) {
+                for (let i = 0; i <= (target.length - search.length - 1); i++) {
+                    let j = 0;
+
+                    while ((j <= search.length) && (target[i + j] === search[j])) {
+                        j += 1;
+                    }
+
+                    if (j === search.length) {
+                        return i;
+                    }
+                }
+
+                return -1;
+            }
+
+            console.log(findmatch("числа", "Это нечётные числа"));
+        </script>
+    </body>
+</html>
